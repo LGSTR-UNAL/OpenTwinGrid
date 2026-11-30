@@ -50,13 +50,11 @@ Python version supported by it (for PowerFactory 2023 SP3, Python 3.10 with the 
 ## Data
 
 The repository contains only the equipment tables (`data/elements/`) and the public benchmark
-of the validation (`validation/benchmark/`). The network datasets are archived on Zenodo
-(**DOI: to be added**) and must be placed in `data/processed/OSM/`:
+of the validation (`validation/benchmark/`). The DEC&DEP network of the paper is archived on Zenodo,
+**https://doi.org/10.5281/zenodo.24698770**: unzip it and place `DE-merge-towers-lwcc/` in
+`data/processed/OSM/`. It includes `dc_export/`, the DC model used for the validation.
 
-| Folder | Content |
-|---|---|
-| `DE-merge-towers-lwcc/` | Duke Energy Carolinas & Duke Energy Progress (DEC&DEP) network of the paper, with `dc_export/` (DC model used for the validation) |
-| `PJM/` | PJM Interconnection network |
+The PJM network is not published yet; it can be generated with `notebooks/1.05.df-open-street-maps-data-pjm.ipynb`.
 
 They can also be regenerated with `notebooks/1.05.*`. Inputs that the pipeline downloads or that
 must be placed in `data/external/`:

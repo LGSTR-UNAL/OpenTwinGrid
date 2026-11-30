@@ -13,6 +13,20 @@ authors:
   - family-names: Patino-Echeverri
     given-names: Dalia
 repository-code: "https://github.com/LGSTR-UNAL/OpenTwinGrid"
+references:
+  - type: data
+    title: "OpenTwinGrid network — Duke Energy Carolinas & Duke Energy Progress (DEC&DEP)"
+    authors:
+      - family-names: Perez
+        given-names: Ernesto
+      - family-names: Floros
+        given-names: Dimitris
+      - family-names: Norris
+        given-names: Tyler H.
+      - family-names: Patino-Echeverri
+        given-names: Dalia
+    doi: "10.5281/zenodo.24698770"
+    license: ODbL-1.0
 preferred-citation:
   type: article
   title: "OpenTwinGrid: Constructing Realistic Power Transmission Network Models from Public Sources"
