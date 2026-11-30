@@ -1,0 +1,8 @@
+for_name,Site,Bus,loc_name,Power,Voltage
+ST_way_159455262,SS_Lee Substation,Lee Substation_ST_way_159455262_230.0,PV_cluster_920659,50,230
+ST_way_181301315,SS_Wommack Substation,Wommack Substation_ST_way_181301315_230.,PV_cluster_920609,40,230
+ST_way_1092445069,SS_Scotland Acres Substation,Scotland Acres Substation_ST_way_1092445,PV_cluster_920637,40,115
+ST_way_159455338,SS_Weatherspoon Plant Substation,Weatherspoon Plant Substation_ST_way_159,PV_cluster_920653,27.5,230
+ST_way_67757520,SS_Pleasant Garden Tie Substation,Pleasant Garden Tie Substation_ST_way_67,PV_cluster_920663,22,230
+ST_way_732806092,SS_UNKNOWN(1234),UNKNOWN_ST_way_732806092_115.0,PV_cluster_921335,40,115
+ST_way_159455260,SS_Richmond Substation,Richmond Substation_ST_way_159455260_230,PV_cluster_923973,40,230

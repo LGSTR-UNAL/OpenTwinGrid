@@ -1,0 +1,39 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "opensource_transmission_network"
+version = "0.0.1"
+description = "OpenTwinGrid: realistic transmission network models from public data"
+authors = [
+  { name = "Ernesto Perez" },
+  { name = "Dimitris Floros" },
+  { name = "Tyler H. Norris" },
+  { name = "Dalia Patino-Echeverri" },
+]
+
+readme = "README.md"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    
+]
+requires-python = ">=3.10"
+
+[tool.black]
+line-length = 99
+include = '\.pyi?$'
+exclude = '''
+/(
+    \.git
+  | \.venv
+)/
+'''
+
+[tool.ruff.lint.isort]
+known-first-party = ["opensource_transmission_network"]
+force-sort-within-sections = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

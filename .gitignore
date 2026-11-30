@@ -1,0 +1,22 @@
+# Environment
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+
+# Data (see README: download from Zenodo or regenerate with the pipeline)
+data/external/*
+data/interim/*
+data/processed/*
+data/raw/*
+!data/**/.gitkeep
+
+# Outputs
+logs/
+reports/
+validation/results/*
+!validation/results/.gitkeep
+*.pkl

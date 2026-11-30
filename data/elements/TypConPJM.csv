@@ -1,0 +1,33 @@
+loc_name,uline,sline,e:ncsub,dsubc,iModel,rpha_tmax,rpha,erpha,diaco,iskin,desc
+C_p_220kV_parakeet ,220,0.679,1,0.4,0,0.09,0.09,10,22.9,1,Cable Parakeet - ACSR - Centelsa - 556MCM 230 kV
+C_p_230kV_parakeet_3w,230,2.037,3,0.4,0,0.09,0.09,10,22.9,1,Cable Parakeet - ACSR - Centelsa - 556MCM 230 kV
+C_p_230kV_parakeet_2w,230,1.358,2,0.4,0,0.09,0.09,10,22.9,1,Cable Parakeet - ACSR - Centelsa - 556MCM 230 kV
+C_p_230kV_parakeet ,230,0.679,1,0.4,0,0.09,0.09,10,22.9,1,Cable Parakeet - ACSR - Centelsa - 556MCM 230 kV
+SW_230kV_OPGW,230,0.4,1,0.1,0,0.3,0.3,7.25,16.7,1,OPGW AC47/62/699 Aflgglobal 230kV
+SW_220kV_OPGW,220,0.4,1,0.1,0,0.3,0.3,7.25,16.7,1,OPGW AC47/62/699 Aflgglobal 230kV
+C_p_500kV_peackoc_4w,500,3.05,4,0.4,0,0.09,0.09,11.682,24.2,1,Cable Peacock - ACSR - Centelsa - 605MCM 500kV
+C_p_500kV_peackoc_3w,500,2.2875,3,0.4,0,0.09,0.09,11.682,24.2,1,Cable Peacock - ACSR - Centelsa - 605MCM 500kV
+C_p_500kV_peackoc_2w,500,1.525,2,0.4,0,0.09,0.09,11.682,24.2,1,Cable Peacock - ACSR - Centelsa - 605MCM 500kV
+C_p_500kV_peackoc,500,1.525,2,0.4,0,0.09,0.09,11.682,24.2,1,Cable Peacock - ACSR - Centelsa - 605MCM 500kV
+C_p_345kV_peackoc_4w,345,3.05,4,0.4,0,0.09,0.09,11.682,24.2,1,Cable Peacock - ACSR - Centelsa - 605MCM 500kV
+C_p_345kV_peackoc_3w,345,2.2875,3,0.4,0,0.09,0.09,11.682,24.2,1,Cable Peacock - ACSR - Centelsa - 605MCM 500kV
+C_p_345kV_peackoc_2w,345,1.525,2,0.4,0,0.09,0.09,11.682,24.2,1,Cable Peacock - ACSR - Centelsa - 605MCM 500kV
+C_p_345kV_peackoc,345,0.7625,1,0.4,0,0.09,0.09,11.682,24.2,1,Cable Peacock - ACSR - Centelsa - 605MCM 500kV
+SW_500kV_OPGW,500,0.4,1,0.1,0,0.3,0.3,7.25,16.7,1,OPGW AC47/62/699 Aflgglobal 500kV
+SW_345kV_OPGW,345,0.4,1,0.1,0,0.3,0.3,7.25,16.7,1,OPGW AC47/62/699 Aflgglobal 500kV
+SW_100kV_OPGW,100,0.4,1,0.1,0,0.2,0.2,7.25,16.7,1,OPGW AC47/62/699 Aflgglobal 500kV
+C_p_100kV_flicker,100,0.617,1,0.4,0,0.12,0.12,7.9,21.5,1,Cable Flicker- ACSR - Centelsa - 477MCM 
+C_p_115kV_flicker,115,0.617,1,0.4,0,0.12,0.12,7.9,21.5,1,Cable Flicker- ACSR - Centelsa - 477MCM 
+C_p_115kV_flicker_2w,115,0.617,2,0.4,0,0.12,0.12,7.9,21.5,1,Cable Flicker- ACSR - Centelsa - 477MCM bundle 2 wires
+C_p_120kV_flicker,120,0.617,1,0.4,0,0.12,0.12,7.9,21.5,1,Cable Flicker- ACSR - Centelsa - 477MCM 
+C_p_138kV_flicker,138,0.617,1,0.4,0,0.12,0.12,7.9,21.5,1,Cable Flicker- ACSR - Centelsa - 477MCM 
+C_p_138kV_flicker_2w,138,1.234,2,0.4,0,0.12,0.12,7.9,21.5,1,Cable Flicker- ACSR - Centelsa - 477MCM bundle 2 wires
+C_p_138kV_flicker_3w,138,1.85,3,0.4,0,0.12,0.12,7.9,21.5,1,Cable Flicker- ACSR - Centelsa - 477MCM bundle 2 wires
+C_p_161kV_flicker,161,0.617,1,0.4,0,0.12,0.12,7.9,21.5,1,Cable Flicker- ACSR - Centelsa - 477MCM 
+C_p_161kV_flicker_2w,161,1.234,2,0.4,0,0.12,0.12,7.9,21.5,1,Cable Flicker- ACSR - Centelsa - 477MCM 
+SW_115kV_OPGW,115,0.4,1,0.1,0,0.2,0.2,7.25,16.7,1,OPGW AC47/62/699 Aflgglobal 500kV
+SW_161kV_OPGW,161,0.4,1,0.1,0,0.2,0.2,7.25,16.7,1,OPGW AC47/62/699 Aflgglobal 500kV
+SW_138kV_OPGW,138,0.4,1,0.1,0,0.2,0.2,7.25,16.7,1,OPGW AC47/62/699 Aflgglobal 500kV
+C_p_765kV_peackoc_4w,765,3.05,4,0.4,0,0.09,0.09,11.682,24.2,1,Cable Peacock - ACSR - Centelsa - 605MCM 500kV
+SW_765kV_OPGW,765,0.4,1,0.1,0,0.3,0.3,7.25,16.7,1,OPGW AC47/62/699 Aflgglobal 500kV
+SW_120kV_OPGW,20,0.4,1,0.1,0,0.2,0.2,7.25,16.7,1,OPGW AC47/62/699 Aflgglobal 500kV

@@ -1,0 +1,80 @@
+﻿loc_name,desc,chr_name,icolor
+BND,Boundary,BND,0
+APCo,"APPALACHIAN POWER CO, Appalachian Power Company",APCo,1
+BRMEMC,BLUE RIDGE ELEC MEMBER CORP - (NC),BRMEMC,2
+BSMH,BROOKFIELD SMOKY MOUNTAIN HYDROPOWER LLC,BSMH,3
+DEC,"DUKE ENERGY CAROLINAS, LLC",DEC,4
+DEP,"DUKE ENERGY PROGRESS - (NC), Duke Power, PROGRESS ENERGY CAROLINAS INC,DUKE ENERGY PROGRESS - (NC), Duke Energy Progress, LLC",DEP,5
+EMEMC,EDGECOMBE-MARTIN COUNTY E M C,EMEMC,6
+GPC,GEORGIA POWER CO,GPC,7
+SCE&G,"SOUTH CAROLINA ELECTRIC&GAS COMPANY, South Carolina Electric & Gas Company, South Carolina Gas & Electric, SOUTH CAROLINA ELECTRIC&GAS CO, SCE&CO, SCE&G, Carolina Electric & Gas Company",SCE&G,8
+TVA,"TENNESSEE VALLEY AUTHORITY, Tennessee Valley Authority",TVA,9
+VEPCO,"VIRGINIA ELECTRIC & POWER CO,Virginia Electric & Power Company; Virginia Electric and Power Company; Virginia Electric and Power Company, Virginia Electric & Power Company",VEPCO,10
+CK,City of Kinston - (NC),CK,11
+NAV,"Not Available, NOT AVAILABLE",NAV,12
+FBEM,FRENCH BROAD ELEC MEMBER CORP,FBEM,13
+BRE,Blue Ridge Energy,BRE,14
+CHP,City of High Point,CHP,15
+REMC,Randolph EMC,REMC,16
+GUC,Greenville Utilities Commission,GUC,18
+JOEMC,Jones-Onslow EMC,JOEMC,19
+EU,Energy United,EU,20
+LREMC,Lumbee River EMC,LREMC,21
+SREMC,South River Electric Membership Corporation,SREMC,22
+PGEMC,Pitt & Greene EMC,PGEMC,23
+DOME, Dominion Energy,DOME,24
+TIDEEMC,Tideland EMC,TIDEEMC,25
+AEP,American Electric Power,AEP,26
+PNECO,"Pennsylvania Electric Company,PECO;Penelec",PNECO,27
+FE,FirstEnergy,FE,28
+MAIT,Mid-Atlantic Interstate Transmission,MAIT,29
+ACE,Atlantic City Electric,ACE,30
+PEPC,Potomac Electric Power Company,PEPC,31
+PPL,PPL,PPL,32
+ATSI,"ATSI, ATS",ATSI,34
+WPP,"Western Penn Power,Western Penn Power; West Penn Power Company; West Penn Power",WPP,35
+ME,"Met-Ed; Metropolitan Edison, Metropolitan Edison, Metropolitan Edison,ME",ME,36
+COMED,Commonwealth Edison,COMED,37
+MPC,Monongahela Power Company; Mon Power,MPC,38
+PSEG,Public Service Enterprise Group; PSE&G,PSEG,39
+AEPO,AEP Ohio,AEPO,40
+AEC,Admas Electric Cooperative,AEC,41
+APS,Allegheny Power Systems,APS,42
+AEC,American Transmission Company,AEC,43
+ATSI,"American Transmission Systems, American Transmission Systems Incoprated",ATSI,44
+AMTRAK,Amtrak,AMTRAK,45
+APS,APS,APS,46
+BGE,Baltimore Gas and Electric,BGE,47
+BM,"Buchanan Minerals, LLC",BM,48
+CVE,Central Virginia Electric Cooperative,CVE,49
+COH,City of Harrisonburg,COH,50
+COM,City of Milford,COM,51
+CPP,Cleveland Public Power,CPP,52
+CONED,Consolidated Edison,CONED,53
+CE,Consumers Energy,CE,54
+DPL,Dayton Power & Light,DPL,55
+DPL,Delmarva Power,DPL,56
+DOM,Dominion Virginia Power;Dominion;Dominion Energy,DOM,57
+DTE,DTE Energy,DTE,58
+DL,Duquesne Light,DL,59
+EKP,"East Kentucky Power Coop, Inc; East Kentucky Power Cooperative;East Kentucky Power Cooperative, Inc; East Kentucky Power Cooperative, Inc.",EKP,60
+HI,Holtec International,HI,61
+IC,"Illuminating Comapny,Illuminating Company",IC,62
+IMC,Indiana Michigan Power,IMC,63
+ITC,ITC,ITC,64
+JCPL,Jersey Central Power and Light,JCPL,65
+KUC,Kentucky Utilities Company,KUC,66
+KPC,Kingsport Power Company,KPC,67
+MAE,MidAmerican Energy,MAE,68
+NJT,New Jersey Transit,NJT,69
+NIPSC,Northern Indiana Public Service Company,NIPSC,70
+OR,Orange & Rockland,OR,71
+PHEC,Philadelphia Electric Company,PHEC,72
+PJM,PJM,PJM,73
+PECO,Potomac Edison; The Potomac Edison Company,PECO,74
+REC,Rappahannock Electric Cooperative,REC,75
+SEPTA,SEPTA,SEPTA,76
+SVEC,Shenandoah Valley Electric Cooperative,SVEC,77
+SMEC,Southern Maryland Electric Cooperative,SMEC,78
+SEC,Southside Electric Cooperative,SEC,79
+VNG,Virginia National Guard,VNG,80

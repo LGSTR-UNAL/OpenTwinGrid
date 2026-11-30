@@ -1,0 +1,6 @@
+loc_name,nt3ph,strn3_h,strn3_m,strn3_l,utrn3_h,utrn3_m,utrn3_l,tr3cn_h,nt3ag_h,tr3cn_m,nt3ag_m,tr3cn_l,nt3ag_l,uktr3_h,uktr3_m,uktr3_l,pcut3_h,pcut3_m,pcut3_l,desc
+T3W_500_230_115,3,500,500,500,500,230,115,YN,0,YN,0,YN,0,10,10,10,0,0,0,Transformer 500 MVA - Assumption
+T3W_500_230_138,3,500,500,500,500,230,138,YN,1,YN,1,YN,1,10,10,10,0,0,0,Transformer 500 MVA - Assumption
+T3W_500_230_100,3,500,500,500,500,230,100,YN,2,YN,2,YN,2,10,10,10,0,0,0,Transformer 500 MVA - Assumption
+T3W_500_230_161,3,500,500,500,500,230,161,YN,3,YN,3,YN,3,10,10,10,0,0,0,Transformer 500 MVA - Assumption
+T3W_500_115_115,3,500,500,500,500,115,115,YN,0,YN,0,YN,0,10,10,10,0,0,0,Transformer 500 MVA - Assumption

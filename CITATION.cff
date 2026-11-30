@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use OpenTwinGrid, please cite the paper below."
+title: "OpenTwinGrid"
+type: software
+authors:
+  - family-names: Perez
+    given-names: Ernesto
+  - family-names: Floros
+    given-names: Dimitris
+  - family-names: Norris
+    given-names: Tyler H.
+  - family-names: Patino-Echeverri
+    given-names: Dalia
+repository-code: "https://github.com/LGSTR-UNAL/OpenTwinGrid"
+preferred-citation:
+  type: article
+  title: "OpenTwinGrid: Constructing Realistic Power Transmission Network Models from Public Sources"
+  authors:
+    - family-names: Perez
+      given-names: Ernesto
+    - family-names: Floros
+      given-names: Dimitris
+    - family-names: Norris
+      given-names: Tyler H.
+    - family-names: Patino-Echeverri
+      given-names: Dalia
+  journal: "Energies"
+  year: 2027
+  notes: "Under review; volume, pages and DOI to be completed on publication."

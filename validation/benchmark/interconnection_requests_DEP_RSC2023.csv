@@ -1,0 +1,25 @@
+request_id,capacity_MW,battery,county,sub1,sub2,voltage_kV,connecting_facility
+915751,80.0,yes,Granville,Henderson,Pearson,230.0,TL
+915761,74.9,yes,Chesterfield,Pageland,Tap,115.0,TL
+915767,50.0,yes,Darlington,Robinson,Florence,230.0,Tl
+915771,50.0,yes,Darlington,Darlington,Bennettsville,230.0,Tl
+915773,65.0,yes,Dilllon,Weatherspoon,Latt,230.0,Tl
+915787,65.0,yes,Florence,Florence,Kingstree,230.0,Tl
+916493,75.0,yes,Kershaw,Robinson,Camden,230.0,Tl Junction
+916613,46.5,no,Richmond,Robinson,Rockingham,230.0,Tl
+917443,80.0,yes,Scotland,Raeford,Richmond,230.0,Tl North Line
+917501,74.9,no,Marion,Dupont,Marion,115.0,Tl
+917739,63.9,yes,Marion,Dupont,Marion,115.0,Tl
+918039,74.9,no,Cumberland,Erwin,Fayetteville East,230.0,Tl
+918111,60.0,no,Dalington,Camdem,Junction,115.0,Tl
+919085,74.9,no,Kershaw,Camdem,Junction,115.0,Tl
+919393,100.0,yes,Wake,Harris,Wake,230.0,Tl
+920609,80.0,no,Wayne,Wommack,Wayne,230.0,Tl South 
+920637,80.0,no,Scotland,Laurinburg,Raeford,115.0,Tl
+920651,70.0,yes,Darlington,Robinson Florence,FLorence,230.0,Tl
+920653,55.0,yes,Robeson,Weatherspoon,Fayeteville,230.0,Tl
+920659,67.0,yes,Wayne,Lee,Wommack,230.0,Tl
+920661,72.0,yes,Wayne,Goldsboro,Kinston DuPont,115.0,
+920663,44.0,yes,Randolph,Asheboro,Pleasant Garden,230.0,Tl
+921335,80.0,no,Duplin,Tri-County EMC,MtOlive POD,115.0,Tl Tap
+923973,275.0,no,Richmond,Lauringburg,Richmond,230.0,Tl
