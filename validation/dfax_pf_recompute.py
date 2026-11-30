@@ -27,6 +27,12 @@ def main():
     app = pf.GetApplicationExt()
     if app.ActivateProject(args.project) != 0:
         raise SystemExit(f"Project not found: {args.project}")
+    if app.GetActiveStudyCase() is None:  # a freshly activated project may have no active study case
+        cases = app.GetProjectFolder('study').GetContents('*.IntCase', 1)
+        if cases:
+            cases[0].Activate()
+    for net in app.GetProjectFolder('netdat').GetContents('*.ElmNet', 1):
+        net.Activate()
     gens = pd.read_csv(DFAX_DIR / "Cluster_gen.csv")
     lines_df = pd.read_csv(DFAX_DIR / "Cluster_lin.csv")
     all_lines = {l.loc_name: l for l in app.GetCalcRelevantObjects("*.ElmLne")}

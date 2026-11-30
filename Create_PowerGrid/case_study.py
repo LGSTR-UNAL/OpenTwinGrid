@@ -56,5 +56,7 @@ def resolve_case_study_inputs(case_study: str) -> dict:
         "lne_file": ELEMENTS_DIR / "TypLne.csv",
         "owner_file": ELEMENTS_DIR / "Owners.csv",
         "areas_file": ELEMENTS_DIR / c["areas_file"],
+        "manual_lines_file": ELEMENTS_DIR / f"ManualLines_{case_study}.csv",
+        "external_grids_file": ELEMENTS_DIR / f"ExternalGrids_{case_study}.csv",
         "vgen": 16.5,
     }

@@ -79,6 +79,12 @@ def main():
         raise SystemExit("PowerFactory not available")
     if app.ActivateProject(args.project) != 0:
         raise SystemExit(f"Project not found: {args.project}")
+    if app.GetActiveStudyCase() is None:  # a freshly activated project may have no active study case
+        cases = app.GetProjectFolder('study').GetContents('*.IntCase', 1)
+        if cases:
+            cases[0].Activate()
+    for net in app.GetProjectFolder('netdat').GetContents('*.ElmNet', 1):
+        net.Activate()
     ldf = app.GetFromStudyCase("ComLdf")
     ldf.iopt_net = 2                     # DC load flow, as in Create_PowerGrid/DFAX.py
     if ldf.Execute() != 0:

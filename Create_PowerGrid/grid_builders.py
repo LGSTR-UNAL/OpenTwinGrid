@@ -212,3 +212,56 @@ def build_loads(Nodes_data_find, loads_df: pd.DataFrame, create_cubSW) -> list:
         created.append(load)
     logger.info(f"Loads created: {len(created)}")
     return created
+
+
+def build_manual_lines(Net, library, Nodes_data_find, manual_df: pd.DataFrame, find_bus, create_cubSW, tol_node: float = 0.02) -> list:
+    """Lines added by hand to close gaps of the OSM topology (data/elements/ManualLines_<case>.csv:
+    NAME, FROM_NODE, TO_NODE, VOLTAGE_KV, LENGTH_KM, TOWER_TYPE)."""
+    created = []
+    for _, r in manual_df.iterrows():
+        ends = []
+        for node in (r['FROM_NODE'], r['TO_NODE']):
+            key = 'ST_' + str(node)
+            if key not in Nodes_data_find.index:
+                break
+            subs = Nodes_data_find.loc[key, 'SITE_OBJ'].GetChildren(0, '*.ElmSubstat')
+            ends.append(find_bus(subs, float(r['VOLTAGE_KV']), tol_node))
+        if len(ends) != 2 or None in ends:
+            logger.warning(f"Manual line {r['NAME']}: endpoint not found")
+            continue
+        line = Net.CreateObject('ElmLne', 'LM_' + str(r['NAME']))
+        line.for_name = 'LM_' + str(r['NAME'])
+        typ = library.GetContents(str(r['TOWER_TYPE']), True)
+        if typ:
+            line.typ_id = typ[0]
+            line.nlnum = int(getattr(typ[0], 'nlcir', 1) or 1)
+        line.uknom = float(r['VOLTAGE_KV'])
+        line.dline = float(r['LENGTH_KM'])
+        line.bus1 = create_cubSW(ends[0], line.loc_name)
+        line.bus2 = create_cubSW(ends[1], line.loc_name)
+        created.append(line)
+    logger.info(f"Manual lines created: {len(created)}/{len(manual_df)}")
+    return created
+
+
+def build_external_grids(Nodes_data_find, xnet_df: pd.DataFrame, find_bus, create_cubSW, tol_node: float = 0.02) -> list:
+    """External grids at boundary nodes (data/elements/ExternalGrids_<case>.csv: NODE_ID, VOLTAGE_KV, NAME),
+    voltage-controlled (PV) with zero scheduled interchange; PowerFactory selects the reference."""
+    created = []
+    for _, r in xnet_df.iterrows():
+        key = 'ST_' + str(r['NODE_ID'])
+        if key not in Nodes_data_find.index:
+            logger.warning(f"External grid node not found: {r['NODE_ID']}")
+            continue
+        site = Nodes_data_find.loc[key, 'SITE_OBJ']
+        bus = find_bus(site.GetChildren(0, '*.ElmSubstat'), float(r['VOLTAGE_KV']), tol_node)
+        if bus is None:
+            logger.warning(f"External grid {r['NAME']}: bus at {r['VOLTAGE_KV']} kV not found")
+            continue
+        xnet = bus.GetParent().CreateObject('ElmXnet', 'External Grid')
+        xnet.bustp = 'PV'
+        xnet.pgini = 0.0
+        xnet.bus1 = create_cubSW(bus, xnet.loc_name)
+        created.append(xnet)
+    logger.info(f"External grids created: {len(created)}/{len(xnet_df)}")
+    return created

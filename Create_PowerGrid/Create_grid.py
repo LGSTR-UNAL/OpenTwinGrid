@@ -30,7 +30,7 @@ from grid_logic import clean_str, parse_numbers, parse_numbers_all, check_field,
 n_lines_typical = 0       # lines that use the typical bundle of their voltage level
 n_lines_without_type = 0  # lines with no tower type for their voltage/circuits
 from case_study import resolve_case_study_inputs
-from grid_builders import build_sites, build_transformers, build_lines, build_loads, build_generators
+from grid_builders import build_sites, build_transformers, build_lines, build_loads, build_generators, build_manual_lines, build_external_grids
 from loaders import osm_loader
 
 #************************************************************************
@@ -308,7 +308,7 @@ def create_line(Net,library,Lname,for_name,coordinates,Length,
     else:
         n_lines_without_type += 1
         log_warn('No line type for %s (Voltage: %s kV, circuits: %s, wires: %s)' %(Lin1.loc_name,str(int(V_lin_nom)),circuits_v,wires_v))
-    Lin1.nlnum=circuits_v
+    Lin1.nlnum=min(circuits_v,2)  # tower types have at most two circuits (as in the paper model)
     Lin1.dline=Length #in km
     Lin1.SetAttribute('c:GPScoords',coordinates.tolist())
     if owner!=[]:
@@ -350,8 +350,7 @@ def find_bus(Sbs_src,uknom,tol_node) ->pf.DataObject:
             break
     
     if not bus_src_found :
-        log_warn('Voltage of the Line not found: ' )
-        log_warn('Voltage_node: %s SS: %s' %str(Node_V_nom,Sbs_src[0].loc_name))
+        log_warn('Bus at %s kV not found in %s' %(uknom, Sbs_src[0].loc_name if Sbs_src else 'site without substations'))
         bus_src=None
     return bus_src
 
@@ -419,6 +418,7 @@ if __name__ == "__main__":
             logging.info('Project Created: %s' %proj.loc_name)
         else:
             proj=app.GetActiveProject()
+            proj.Deactivate()  # an active project cannot be deleted (PowerFactory would create '<name>(1)')
             proj.Delete()
             proj=app.CreateProject(prj_name,grd_name)
             log_info('Project Loaded: %s' %proj.loc_name)
@@ -541,6 +541,14 @@ if __name__ == "__main__":
         build_lines(Net, library, Nodes_data_find, Lines, owners, Owner_folder, cond, tow, Vmin,
                     create_line, find_sub, find_bus, create_cubSW, find_owner, tol_node)
         log_info('Transmission Lines Created')
+        # Optional manual topology fixes of the case study (data/elements/ManualLines_<case>.csv,
+        # ExternalGrids_<case>.csv), e.g. lines missing in OSM and boundary external grids
+        manual_file = case_inputs['manual_lines_file']
+        if Path(manual_file).exists():
+            build_manual_lines(Net, library, Nodes_data_find, pd.read_csv(manual_file), find_bus, create_cubSW, tol_node)
+        xnet_file = case_inputs['external_grids_file']
+        if Path(xnet_file).exists():
+            build_external_grids(Nodes_data_find, pd.read_csv(xnet_file), find_bus, create_cubSW, tol_node)
 
         ## Creating Loads
 

@@ -1,0 +1,5 @@
+NAME,FROM_NODE,TO_NODE,VOLTAGE_KV,LENGTH_KM,TOWER_TYPE,REASON
+Lilesville_bridge_230kV,node_1964935631,node_169244644,230,0.213,T_230kV,OSM gap between two towers of the Lilesville - DPC Oakboro corridor
+Brunswick_Mayo_500kV,combined_584087509,combined_159455235,500,108.561,T_500kV,Closes the 500 kV ring at the northern boundary (line not mapped in OSM)
+JacksonsFerry_Mayo_500kV,way_89204782,combined_159455235,500,176.681,T_500kV,Closes the 500 kV ring at the northern boundary (line not mapped in OSM)
+Rockingham_tower_230kV,node_1964935170,way_159607213,230,0.302,T_230kV_2cir,Connects the last OSM tower to Rockingham substation

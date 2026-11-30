@@ -83,7 +83,9 @@ Line parameters are computed by PowerFactory from the tower geometry (`data/elem
 and conductor (`TypCon*.csv`) tables. Each line uses the tower of its voltage level and number of
 circuits (OSM `circuits` tag); the OSM `wires` tag selects the bundle when the conductor table has
 that variant, otherwise the typical bundle of the voltage level is used. Loads are the PUMA demand
-at the peak hour distributed by node load share. See `Create_PowerGrid/README.md`.
+at the peak hour distributed by node load share. Optional manual topology fixes and boundary
+external grids are read from `data/elements/ManualLines_<case>.csv` and `ExternalGrids_<case>.csv`.
+See `Create_PowerGrid/README.md`.
 
 ## Reproducing the validation of the paper
 

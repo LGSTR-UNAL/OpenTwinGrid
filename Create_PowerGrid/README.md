@@ -46,5 +46,11 @@ py -3.10 Create_PowerGrid/Create_grid.py DE OTG_DE     # <case: DE | PJM> <proje
   (`data/interim/TypSym_<case>.csv`); solar, wind and storage are static generators.
 - **Loads**: PUMA demand of the peak hour of `demand.csv` distributed by node load share
   (`LOAD_PERCENT`), power factor 0.95. Boundary nodes outside the balancing authority get no load.
-- **Boundaries**: the boundary nodes are retained; interchange with neighbouring systems is not
-  modelled.
+- **Manual topology fixes** (optional, per case): `data/elements/ManualLines_<case>.csv` adds lines
+  missing in OSM (for DE: a 230 kV gap in the Lilesville corridor, the tower–substation link at
+  Rockingham and two 500 kV lines that close the northern ring), and
+  `data/elements/ExternalGrids_<case>.csv` places external grids (PV, zero scheduled interchange)
+  at boundary nodes. With them the DE build reproduces the network of the paper (DFAX of the
+  monitored lines within 0.08 percentage points for the same sink).
+- **Dispatch**: generators are created with zero set-point; the external grid chosen by
+  PowerFactory as reference balances the load. Dispatch scenarios must be defined by the user.
