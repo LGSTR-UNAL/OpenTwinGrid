@@ -111,5 +111,5 @@ See `CITATION.cff`.
 
 ## License
 
-Code: **to be defined**. Data derived from OpenStreetMap: Open Database License (ODbL), see
-`DATA_LICENSE.md`.
+Code: BSD 3-Clause License (`LICENSE`). Data derived from OpenStreetMap: Open Database License
+(ODbL), see `DATA_LICENSE.md`.

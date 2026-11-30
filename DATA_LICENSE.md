@@ -9,7 +9,7 @@
 | Population density grid | WorldPop | CC BY 4.0 |
 | Control areas | HIFLD | See HIFLD terms of use |
 | DFAX benchmark (`validation/benchmark/`) | Duke Energy Progress, 2023 Resource Solicitation Cluster (Phase 1) Study Report (public) | Values cited from the public report |
-| Equipment tables (`data/elements/`) | Authors (typical parameters; conductor data from public catalogues) | Same license as the code |
+| Equipment tables (`data/elements/`) | Authors (typical parameters; conductor data from public catalogues) | BSD 3-Clause (same as the code) |
 
 Tower geometries were estimated from openly licensed street-level imagery (Mapillary, CC BY-SA 4.0)
 and the authors' photographs; no imagery is redistributed in this repository.

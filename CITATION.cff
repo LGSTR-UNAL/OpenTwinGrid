@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use OpenTwinGrid, please cite the paper below."
 title: "OpenTwinGrid"
 type: software
+license: BSD-3-Clause
 authors:
   - family-names: Perez
     given-names: Ernesto
