@@ -77,6 +77,7 @@ See `DATA_LICENSE.md` for the licenses of the data.
 
 ```bash
 py -3.10 Create_PowerGrid/Create_grid.py DE OTG_DE      # case DE or PJM; project name (re-created!)
+py -3.10 Create_PowerGrid/dispatch.py OTG_DE             # generation dispatch that balances the load
 ```
 
 Line parameters are computed by PowerFactory from the tower geometry (`data/elements/TypTow*.csv`)

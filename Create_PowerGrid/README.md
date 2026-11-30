@@ -19,6 +19,7 @@ py -3.10 Create_PowerGrid/Create_grid.py DE OTG_DE     # <case: DE | PJM> <proje
 | `grid_logic.py` | Pure logic: circuits/cables/wires parsing, line-type selection, voltage levels | no |
 | `grid_builders.py` | Element creation (sites, transformers, lines, loads, generators) | yes (objects passed in) |
 | `functions_grid.py` | Creation of the equipment library from the tables in `data/elements/` | yes |
+| `dispatch.py` | Generation dispatch that balances the load (`compute_dispatch` is pure Python) | yes, to apply it |
 | `pf_smoke_test.py` | Manual end-to-end check with a small synthetic network | yes |
 
 ## Inputs
@@ -52,5 +53,10 @@ py -3.10 Create_PowerGrid/Create_grid.py DE OTG_DE     # <case: DE | PJM> <proje
   `data/elements/ExternalGrids_<case>.csv` places external grids (PV, zero scheduled interchange)
   at boundary nodes. With them the DE build reproduces the network of the paper (DFAX of the
   monitored lines within 0.08 percentage points for the same sink).
-- **Dispatch**: generators are created with zero set-point; the external grid chosen by
-  PowerFactory as reference balances the load. Dispatch scenarios must be defined by the user.
+- **Dispatch**: generators are created with zero set-point. `dispatch.py` sets a dispatch that
+  balances the load (port of the scenario script used for the paper): nuclear at 0.9 of its
+  rating, solar at 0.2, wind at 0.3, and the remaining synchronous units at a common loading factor
+  (`--mode proportional`, reproducible) or at random factors around it (`--mode random --seed N`,
+  as in the original script):
+
+      py -3.10 Create_PowerGrid/dispatch.py OTG_DE
